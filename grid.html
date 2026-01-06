@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>GRID</title>
+    </head>
+    <style>
+        #rows{
+            background-color: black;
+            display: grid;
+            grid-template-columns:2fr;
+            grid-template-rows: 50px 50px 50px 50px 50px 50px 50px;
+            width: 500px;
+            row-gap: 10px;
+        }
+        #row1{
+            background-color: darkcyan;
+        } 
+        #row2{
+            background-color: coral;
+        }
+        #row3{
+            background-color:gold;
+        }  
+        #row3{
+            background-color: yellowgreen;
+        } #row4{
+            background-color: hotpink;
+        } 
+        #row5{
+            background-color: blueviolet;
+        } #row6{
+            background-color: burlywood;
+        } #row7{
+            background-color: palevioletred;
+        } 
+    </style>
+    <body>
+        <div id="rows">
+            <div id="row1">row1</div>
+            <div id="row2" rowspan="3">row2</div>
+            <div id="row3" >row3</div>
+            <div id="row4" >row4</div>
+            <div id="row5" >row5</div>
+            <div id="row6" >row6</div>
+            <div id="row7" >row7</div>
+        </div>
+    </body>
+</html>

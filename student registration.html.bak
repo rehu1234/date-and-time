@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html>
+    <html>
 		<head>
-				<title>student registration form using</title>
+			<title>student registration form using</title>
 		</head>
-		<body bgcolor="orange">
+			<body bgcolor="orange">
 				<!--forms-->
 				<h3>student registration</h3>
 				<form action="registration.py" method="post">
