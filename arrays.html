@@ -1,0 +1,40 @@
+<html>
+    <head>
+        <title>ARRAYS</title>
+    </head>
+    <body>
+        <h3 class="names"></h3>
+        <p class="names"></p>
+        <p class="names"></p>
+        <p class="names"></p>
+        <p class="names"></p>
+        <p class="names"></p>
+        <p class="names"></p>
+        <p class="names"></p>
+        <p class="names"></p>
+        <p class="names"></p>
+        <p class="names"></p>
+    </body>
+    <script>
+        let frontend=["rehu","reshu","sonu","naju"]
+        let names=document.getElementsByClassName('names')
+        names[0].innerHTML='All of the names:'+frontend
+        names[1].innerHTML='names all count:'+frontend.length
+        names[2].innerHTML='particular name:'+frontend[2]
+        frontend.push("suhana")
+        names[3].innerHTML='names all values:'+frontend
+        frontend.unshift("junnu")
+        names[4].innerHTML='names all values:'+frontend
+        frontend.sort()
+        names[5].innerHTML='names sort:'+frontend
+        frontend.reverse()
+        names[6].innerHTML='names reverse:'+frontend
+        frontend.pop()
+        names[7].innerHTML='names after pop:'+frontend
+        frontend.shift()
+        names[8].innerHTML='names after shift:'+frontend
+        names[9].innerHTML='indexof boostrap:'+frontend.indexOf
+        frontend.splice(frontend.indexOf("bootstrap"),3)
+        names[10].innerHTML="names after splice:"+frontend 
+    </script>
+</html>

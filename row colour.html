@@ -1,0 +1,21 @@
+ <html>
+    <head>
+        <title>row color</title>
+    </head>
+    <body>
+        <h2>row color</h2>
+    <script>
+        let colors=["pink","red","yellow","blue","green","violet","orange","black","maroon","grey"]
+        let value=1
+        document.write("<table border='2'>")
+            for(let row=0;row<=9;row++){
+                document.write("<tr style='background-color:",colors[row-0],"'>")
+                    for(let col=0;col<10;col++){
+                        document.write("<td>",value,"</td>")
+                        value++;
+                    }
+                    document.write("</tr>")
+            }
+            document.write("</tr></table>")
+    </script>
+</html>

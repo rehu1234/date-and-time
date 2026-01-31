@@ -1,0 +1,53 @@
+<html>
+    <head>
+        <title>FORMS REGISTER</title>
+    </head>
+    <style>
+        .yellow{
+            color: yellow;
+        }
+        .brown{
+            color: brown;
+        }
+    </style>
+    <body>
+        <h1>FORM REGISTER</h1>
+        <form onsubmit="return RegisterFormValidatin()">
+            <input type="text" name="texttype" placeholder="enter your name"><br><br>
+            <input type="password" name="passwordtype" placeholder="enter password">
+            <input type="checkbox" onclick="showhidePassword()">show/hide<br><br>
+            <input type="password" name="confirm password" id="confirmpassword" placeholder="confirm"><br><br>
+            <input type="text" id="username" onkeyup="checkusername">
+            <p id="length message" class="red">length must be 8 characters</p>
+            <button type="submit">submit</button>
+        </form>
+        <script>
+            function RegisterFormValidation(){
+                let username=document.getElementById("username").value
+                let password=document.getElementById("password").value
+                let confirmpassword=document.getElementById("confirmpassword").value
+                if(username=="|| password="|| confirmpassword==""){
+                    alert("All the fields must be content")
+                    return false;
+                }
+                else if(password==confirmpassword)
+                {
+                    alert("Register success...")
+                    window.location.href="success.html"
+                    return false;
+                }
+                else{
+                    alert("password and confirm password must be same")
+                    return false;
+                }
+            }
+            function showhidePassword(){
+                let password=document.getElementById("password")
+                if(password.type=="password")
+                    password.type="text"
+                else
+                    password.type="password"
+            }
+        </script>
+    </body>
+</html>
